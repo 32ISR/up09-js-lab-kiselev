@@ -19,4 +19,15 @@ const products = [
   { name: "Наушники", price: 8000 }
 ]
 
-const more15000 = ocenki.filter(n => n > 3)
+const men15000 = products.filter(burmalda => burmalda.price < 10000)
+const vivod2 = men15000.map(burmalda => `Товары меньше 10000: ${burmalda.name}`)
+console.log(vivod2)
+const vivod3 = products.map(burmalda2 => `Товар: ${burmalda2.name}`)
+console.log(vivod3)
+const sumProduct = products.reduce((acc, burmalda3) => acc + burmalda3.price, 0)
+console.log(`Сумма всеx товаров ${sumProduct}`)
+
+const nums = [12, 45, 7, 33, 18]
+
+console.log(nums.some(n1 => n1 > 40))
+console.log(nums.every(n1 => n1 > 5))
